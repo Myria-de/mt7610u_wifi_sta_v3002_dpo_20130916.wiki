@@ -16,29 +16,29 @@ to:
 managed=true
 
 2) Create one script with any name that you like. I have create that on /usr/local/bin/netscript and put on that script:
-#!/bin/sh
+`#!/bin/sh
 modprobe mt7650u_sta
 ifconfig ra0 up
-service NetworkManager restart
+service NetworkManager restart`
 
 3) Save script and change owner and permitions:
-sudo chown root /usr/local/bin/netscript
-sudo chmod +x /usr/local/bin/netscript
+`sudo chown root /usr/local/bin/netscript
+sudo chmod +x /usr/local/bin/netscript`
 
 4) The more easy step for activate module on starting graphics environment(runlevel 2) is create one cron script and put in /etc/cron.d and in any restart for Linux Mint that module is activated.
 Post that I have created other script on /etc/cron.d/netscript and put that content on it:
-SHELL=/bin/sh
+`SHELL=/bin/sh
 PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
 
-@reboot   root    netscript
+@reboot   root    netscript`
 
 5) Save script and change owner and permitions:
-sudo chown root /etc/cron.d/netscript
-sudo chmod +x /etc/cron.d/netscript
+`sudo chown root /etc/cron.d/netscript
+sudo chmod +x /etc/cron.d/netscript`
 
 6) Restart your Linux Mint and use your usbstick in full resources.
 If you get more rapid use, only execute on term that command:
-sudo netscript.
+`sudo netscript`
 
 After much time searching solutions that resolved my problem and finally using Linux Mint 18 with TPLINK T2UH AC600 with 100% bandwidth.
 
